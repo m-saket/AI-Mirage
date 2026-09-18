@@ -1,4 +1,4 @@
-# AI Mirage – The Dungeon Master
+# AI Mirage – The Dungeon Master Game
 
 **AI Mirage** is an advanced, text-based role-playing game powered by Large Language Models (LLMs). The core of this application is an intelligent memory system designed to overcome the typical limitations of LLMs, enabling long-term narrative consistency and a truly persistent world where character choices have lasting consequences.
 
